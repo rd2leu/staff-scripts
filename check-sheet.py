@@ -17,7 +17,7 @@ FNAME = 'rd2l_s34'
 params = {'date': 180} # last 6 months
 # TODO: put a date in the cache for opendota requests
 
-update_mmrs = False
+update_mmrs = True
 update_info = False
 update_privacy = True
 retry = False

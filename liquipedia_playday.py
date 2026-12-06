@@ -13,17 +13,17 @@ search = {
     'tournament': 'main', # mini main side shakira ...
     'season': '34',
     'league': 'Sunday', # Wednesday Sunday
-    'division': '2'
+    'division': '1'
     }
 
 timezone = 'CET'
-start_time_str = 'November 22 2026 - 16:00'
+start_time_str = 'December 06 2026 - 16:00'
 start_time = datetoseconds(start_time_str, 'CET')
 end_time = 2000000000
 
-week = 8
+week = 10
 bestof = 3
-playoff_round = 1 # use 0 for groups
+playoff_round = 3 # use 0 for groups
 force = True
 save = True
 
